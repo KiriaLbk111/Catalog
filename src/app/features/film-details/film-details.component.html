@@ -1,0 +1,29 @@
+<dialog class="film-details">
+    <div class="film-details__content">
+        <button 
+        class="film-details__close" 
+        (click)="close()"
+        aria-label="Close film details"
+        >
+        &times;
+        </button>
+
+        @if (isLoading()) {
+        <div class="film-details__loading">Loading...</div>
+        } @else if (film(); as f) {
+        <img
+            src="{{ f.imgSrc }}"
+            alt="film logo"
+            class="film-details__poster"
+            width="300"
+            height="350"
+        />
+        <h2 class="film-details__title">{{ f.title }}</h2>
+        <p class="film-details__year">
+            {{ f.year }}
+        </p>
+        <p class="film-details__director">Director: {{ f.director }}</p>
+        <p class="film-details__rating">Rating: {{ f.rating }}</p>
+        }
+    </div>
+</dialog>

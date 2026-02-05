@@ -1,0 +1,82 @@
+{
+  "films": [
+    {
+      "id": 1,
+      "title": "Inception",
+      "year": 2010,
+      "imgSrc": "https://kinoreporter.ru/wp-content/webp-express/webp-images/uploads/2020/08/0e66221beb8e0a06d4648ae151a52201-1024x683.jpeg.webp",
+      "director": "Christopher Nolan",
+      "rating": 8.8
+    },
+    {
+      "id": 2,
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+"imgSrc": "https://kinoreporter.ru/wp-content/webp-express/webp-images/uploads/2020/08/0e66221beb8e0a06d4648ae151a52201-1024x683.jpeg.webp",
+      "director": "Christopher Nolan",
+      "director": "Frank Darabont",
+      "rating": 9.3
+    },
+    {
+      "id": 3,
+      "title": "Interstellar",
+"imgSrc": "https://kinoreporter.ru/wp-content/webp-express/webp-images/uploads/2020/08/0e66221beb8e0a06d4648ae151a52201-1024x683.jpeg.webp",
+      "director": "Christopher Nolan",
+      "year": 2014,
+      "director": "Christopher Nolan",
+      "rating": 8.6
+    },
+    {
+      "id": 1,
+      "title": "Inception",
+      "year": 2010,
+      "imgSrc": "https://kinoreporter.ru/wp-content/webp-express/webp-images/uploads/2020/08/0e66221beb8e0a06d4648ae151a52201-1024x683.jpeg.webp",
+      "director": "Christopher Nolan",
+      "rating": 8.8
+    },
+    {
+      "id": 2,
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+"imgSrc": "https://kinoreporter.ru/wp-content/webp-express/webp-images/uploads/2020/08/0e66221beb8e0a06d4648ae151a52201-1024x683.jpeg.webp",
+      "director": "Christopher Nolan",
+      "director": "Frank Darabont",
+      "rating": 9.3
+    },
+    {
+      "id": 3,
+      "title": "Interstellar",
+"imgSrc": "https://kinoreporter.ru/wp-content/webp-express/webp-images/uploads/2020/08/0e66221beb8e0a06d4648ae151a52201-1024x683.jpeg.webp",
+      "director": "Christopher Nolan",
+      "year": 2014,
+      "director": "Christopher Nolan",
+      "rating": 8.6
+    },
+    {
+      "id": 1,
+      "title": "Inception",
+      "year": 2010,
+      "imgSrc": "https://kinoreporter.ru/wp-content/webp-express/webp-images/uploads/2020/08/0e66221beb8e0a06d4648ae151a52201-1024x683.jpeg.webp",
+      "director": "Christopher Nolan",
+      "rating": 8.8
+    },
+    {
+      "id": 2,
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+"imgSrc": "https://kinoreporter.ru/wp-content/webp-express/webp-images/uploads/2020/08/0e66221beb8e0a06d4648ae151a52201-1024x683.jpeg.webp",
+      "director": "Christopher Nolan",
+      "director": "Frank Darabont",
+      "rating": 9.3
+    },
+    {
+      "id": 3,
+      "title": "Interstellar",
+"imgSrc": "https://kinoreporter.ru/wp-content/webp-express/webp-images/uploads/2020/08/0e66221beb8e0a06d4648ae151a52201-1024x683.jpeg.webp",
+      "director": "Christopher Nolan",
+      "year": 2014,
+      "director": "Christopher Nolan",
+      "rating": 8.6
+    }
+  ]
+}

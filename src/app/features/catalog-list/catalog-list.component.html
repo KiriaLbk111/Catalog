@@ -1,0 +1,28 @@
+<main class="catalog-list">
+    <header class="catalog-list__header">
+        <h1 class="catalog-list__title">
+            Каталог фильмов
+        </h1>
+        <div class="catalog-list__search">
+        <input
+            [(ngModel)]="searchQuery"
+            type="text"
+            placeholder="Search movies..."
+            />
+        </div>
+    </header>
+    <section class="catalog-list__films">
+        @if(loading()) {
+            <span>Loading...</span>
+        } @else {
+            @for (film of filmsSignal(); track film.id) {
+                <app-film [film]="film" (emitFilmId)="openMovie($event)">
+                </app-film>
+            }
+        }
+    </section>
+    @if (selectedFilm() && isModalOpen()) {
+        <app-film-details [filmId]="selectedFilm()" (closeFilm)="closeFilmDetails($event)"
+        ></app-film-details>
+    }
+</main>

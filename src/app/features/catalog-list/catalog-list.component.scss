@@ -1,0 +1,21 @@
+.catalog-list {
+    .catalog-list__header {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        input {
+            padding: 8px 12px;
+            width: 300px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+    }
+    .catalog-list__films {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 75px;
+    }
+}
